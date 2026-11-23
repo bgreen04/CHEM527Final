@@ -1,8 +1,8 @@
 # 003: Topic declaration
 
-- **Status:** active
+- **Status:** closed
 - **Created:** 2026-11-07
-- **Updated:** 2026-11-07
+- **Updated:** 2026-11-13
 - **Due:** 2026-11-08, 11:59 pm
 
 ## Goal
@@ -59,3 +59,4 @@ The Canvas entry is in. Close this task after it is, with the URL you submitted 
 ## Progress log
 
 ## Outcome
+completed

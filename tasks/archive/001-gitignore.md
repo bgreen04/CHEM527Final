@@ -1,6 +1,6 @@
 # 001: Write `.gitignore`
 
-- **Status:** active
+- **Status:** closed
 - **Created:** 2026-11-07
 - **Updated:** 2026-11-07
 - **Due:** 2026-11-01, before task 002
@@ -67,3 +67,4 @@ If your data cannot be stored on GitHub, because they are too large or their lic
 ## Progress log
 
 ## Outcome
+completed

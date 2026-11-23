@@ -30,10 +30,14 @@ The student replaces the three lines below and adds a line each time they correc
 
 - Question: How has the pH and ion content of rainwater changed across the USA over time?
 
-- Data: Two data files: BulkIonsData.csv which contains all recorded data points directly used in analysis. Each data point corresponds to a week of rainwater data from a given site. The remaining file titled ntnSites.csv exists to catalogue the geographical position of each site as well as specifying extra information about the nature of the site such as if its rural, urban, isolated, etc. I plan to use the information in ntnSites.csv to generate a topographical map of my analysis as well as additional analysis between site types. 
+- Data: Two data files: BulkIonsData.csv which contains all recorded data points directly used in analysis. Each data point corresponds to a week of rainwater data from a given site. The remaining file titled NTNsites.csv exists to catalogue the geographical position of each site. I plan to use the information in NTNsites.csv to generate a topographical map of my analysis. 
 Both files came from nadp.slh.wisc.edu/networks/national-trends-network/ accessed on 2026-11-13.
+Update, downloaded a more complete version of NTNsites.csv on 2026-11-21 which now includes all sites, not just currently active ones.
 
 - Measured variable: (its column name and unit)
 For ease of writing, the following variables will be defined as "column name: unit, column name: unit, etc...
 In BulkionsData.CSV, ph: pH, conduc: uS/cm, Ca: mg/L, Mg: mg/L, Na: mg/L, NH4: mg/L, NO3: mg/L, Cl: mg/L, SO4: mg/L, Br: mg/L, svol: ml, ppt, mm, subppt: mm.
-In ntnSites.csv, latitude: degrees, longitude: degrees, elevation: m.
+In NTNsites.csv, latitude: degrees, longitude: degrees, elevation: m.
+
+## Specific Requests
+- I have little experience with code, much less python so when you generate code, make sure to include an in-line comment explaining what the line does along with the rational of using it over any other similar method.

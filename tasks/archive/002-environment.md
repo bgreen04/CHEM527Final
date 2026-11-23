@@ -1,6 +1,6 @@
 # 002: Copy the course environment
 
-- **Status:** active
+- **Status:** closed
 - **Created:** 2026-11-07
 - **Updated:** 2026-11-07
 - **Due:** 2026-11-01, after task 001
@@ -79,3 +79,4 @@ The cell in step 4 prints Python 3.14 and the same package versions as a session
 ## Progress log
 
 ## Outcome
+completed
