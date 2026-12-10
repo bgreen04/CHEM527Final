@@ -1,9 +1,9 @@
 # 005: pH Analysis
 
-- **Status:** Closed
-- **Created:** 2022-11-22 
-- **Updated:** 2022-11-22
-- **Due:** 2022-11-22
+- **Status:** done
+- **Created:** 2026-11-22 
+- **Updated:** 2026-11-22
+- **Due:** 2026-11-22
 
 ## Goal
 Initial analysis of the pH values across the selected sites as decided in task 004. Results will be visualized in a map or graph.
@@ -16,7 +16,7 @@ Analyze results for trends/statistical signifigance.
 Analysis of pH is complete with corresponding table.
 
 ## Progress log
-Data is successfully sorted and pH recordings are clustered based on region. Standard pH vs year graph is also produced.
+2026-11-22: Data is successfully sorted and pH recordings are clustered based on region. Standard pH vs year graph is also produced.
 
 ## Outcome
 pH analysis was completed with a corresponding graph and two way paired t-test to see if the difference between starting and ending rain samples are significantly different.

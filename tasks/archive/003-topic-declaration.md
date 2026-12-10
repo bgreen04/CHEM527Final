@@ -1,6 +1,6 @@
 # 003: Topic declaration
 
-- **Status:** closed
+- **Status:** done
 - **Created:** 2026-11-07
 - **Updated:** 2026-11-13
 - **Due:** 2026-11-08, 11:59 pm

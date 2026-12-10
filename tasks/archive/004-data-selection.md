@@ -1,6 +1,6 @@
 # 004: Data Selection
 
-- **Status:** Closed
+- **Status:** done
 - **Created:** 2026-11-21
 - **Updated:** 2026-11-22
 - **Due:** 2026-11-22
@@ -15,7 +15,7 @@ Ask the assistant to parse through the the data set to find the year that has th
 Time period is selected
 
 ## Progress log
-much deliberation with the assistant gave me many different choices to make when picking a threshold for the data, but we came to a final threshold and year range.
+2026-11-22: Much deliberation with the assistant gave me many different choices to make when picking a threshold for the data, but we came to a final threshold and year range.
 Extra analysis on coming to this decision is listed in test-notebooks/dataselection.ipynb.
 
 ## Outcome

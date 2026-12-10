@@ -1,8 +1,8 @@
 # 006: pH Heat Map
 
-- **Status:** Open
+- **Status:** done
 - **Created:** 2026-11-22 
-- **Updated:** 2026-11-22
+- **Updated:** 2026-12-08
 - **Due:** pending
 
 ## Goal
@@ -17,5 +17,7 @@ Create a map of the USA with each NOAA climate region outlined and fill in the s
 Map is done
 
 ## Progress log
+2026-12-8: completed.
 
 ## Outcome
+Color coded map showing relative ph increases for each region was completed.

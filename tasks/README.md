@@ -26,10 +26,11 @@ Newest first. Change the link to `archive/NNN-slug.md` when a task moves.
 
 | Number | Task | Status | Due |
 |---|---|---|---|
-| 006 | [pH heat map](006/ph-heat-map.md) | Open | pending |
-| 005 | [pH analysis](archive/005/data-selection.md) | Closed | 2026-11-22 |
-| 004 | [Data selection](archive/004-data-selection.md) | Closed | 2026-11-22 |
-| 003 | [Topic declaration](archive/003-topic-declaration.md) | closed | 2026-11-08 |
-| 002 | [Copy the course environment](archive/002-environment.md) | closed | 2026-11-01 |
-| 001 | [Write `.gitignore`](archive/001-gitignore.md) | closed | 2026-11-01 |
-| 000 | [Template](000/template.md) | closed | N/A |
+| 007 | [Acid/Base Ion Analysis](archive/007-acid-base-ion-analysis.md) | Done | 2026-12-10 |
+| 006 | [pH heat map](archive/006-ph-heat-map.md) | Done | 2026-12-10 |
+| 005 | [pH analysis](archive/005-pH-analysis.md) | Done | 2026-11-22 |
+| 004 | [Data selection](archive/004-data-selection.md) | Done | 2026-11-22 |
+| 003 | [Topic declaration](archive/003-topic-declaration.md) | Done | 2026-11-08 |
+| 002 | [Copy the course environment](archive/002-environment.md) | Done | 2026-11-01 |
+| 001 | [Write `.gitignore`](archive/001-gitignore.md) | Done | 2026-11-01 |
+| 000 | [Template](000-template.md) | Done | N/A |

@@ -33,11 +33,13 @@ The student replaces the three lines below and adds a line each time they correc
 - Data: Two data files: BulkIonsData.csv which contains all recorded data points directly used in analysis. Each data point corresponds to a week of rainwater data from a given site. The remaining file titled NTNsites.csv exists to catalogue the geographical position of each site. I plan to use the information in NTNsites.csv to generate a topographical map of my analysis. 
 Both files came from nadp.slh.wisc.edu/networks/national-trends-network/ accessed on 2026-11-13.
 Update, downloaded a more complete version of NTNsites.csv on 2026-11-21 which now includes all sites, not just currently active ones.
+Update, downloaded cartographic boundary files from https://www.census.gov/geographies/mapping-files/time-series/geo/cartographic-boundary.html to draw state boundaries for heat map.
 
-- Measured variable: (its column name and unit)
+- Measured variable:
 For ease of writing, the following variables will be defined as "column name: unit, column name: unit, etc...
 In BulkionsData.CSV, ph: pH, conduc: uS/cm, Ca: mg/L, Mg: mg/L, Na: mg/L, NH4: mg/L, NO3: mg/L, Cl: mg/L, SO4: mg/L, Br: mg/L, svol: ml, ppt, mm, subppt: mm.
 In NTNsites.csv, latitude: degrees, longitude: degrees, elevation: m.
+In cb_2024_us_state_20m.zip, latitude: degrees, longitude: degrees
 
 ## Specific Requests
 - I have little experience with code, much less python so when you generate code, make sure to include an in-line comment explaining what the line does along with the rational of using it over any other similar method.
